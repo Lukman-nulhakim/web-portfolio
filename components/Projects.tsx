@@ -28,6 +28,13 @@ const techColors: Record<string, string> = {
 export default function Projects() {
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
+  const [filter, setFilter] = useState<
+    "All" | "Mobile" | "Website" | "Desktop"
+  >("All");
+
+  const filteredProjects = projects.filter(
+    (p) => filter === "All" || p.category === filter,
+  );
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -44,7 +51,7 @@ export default function Projects() {
 
     document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
     return () => observer.disconnect();
-  }, []);
+  }, [filter]);
 
   return (
     <section id="projects" className="py-24 relative">
@@ -60,13 +67,30 @@ export default function Projects() {
           </p>
         </div>
 
+        {/* Filters */}
+        <div className="flex flex-wrap justify-center gap-3 mb-12 reveal">
+          {["All", "Mobile", "Website", "Desktop"].map((f) => (
+            <button
+              key={f}
+              onClick={() => setFilter(f as any)}
+              className={`px-6 py-2 rounded-full font-syne text-sm font-semibold transition-all ${
+                filter === f
+                  ? "bg-primary-500 text-white shadow-lg shadow-primary-500/25"
+                  : "bg-slate-800/50 text-slate-400 hover:bg-slate-800 hover:text-white"
+              }`}
+            >
+              {f}
+            </button>
+          ))}
+        </div>
+
         <div
           className="grid md:grid-cols-2 lg:grid-cols-3 gap-6"
           id="projects-grid"
         >
-          {projects.map((p, i) => (
+          {filteredProjects.map((p, i) => (
             <div
-              key={i}
+              key={p.title}
               className="project-card reveal"
               style={{ transitionDelay: `${i * 0.1}s` }}
             >
@@ -82,6 +106,7 @@ export default function Projects() {
                   alt={p.title}
                   width={600}
                   height={400}
+                  priority={i < 3}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent"></div>

@@ -52,7 +52,7 @@ export default function Hero() {
           }
         });
       },
-      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" },
     );
 
     document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
@@ -60,7 +60,10 @@ export default function Hero() {
   }, []);
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center pt-16 overflow-hidden">
+    <section
+      id="home"
+      className="relative min-h-screen flex items-center pt-16 overflow-hidden"
+    >
       <div
         className="absolute inset-0 opacity-[0.03]"
         id="hero-about"
@@ -78,9 +81,12 @@ export default function Hero() {
               <span className="section-tag">{"//"} Hello, World</span>
             </div>
             <div className="reveal mt-5" style={{ transitionDelay: "0.2s" }}>
-              <p className="font-mono text-slate-400 text-base mb-2">Hi there! I&apos;m</p>
+              <p className="font-mono text-slate-400 text-base mb-2">
+                Hi there! I&apos;m
+              </p>
               <h1 className="font-syne font-extrabold text-5xl md:text-6xl xl:text-7xl text-white leading-[1.05] tracking-tight">
-                Muhammad<br />
+                Muhammad
+                <br />
                 <span className="grad-text">Rhomaedi</span>
               </h1>
             </div>
@@ -92,22 +98,51 @@ export default function Hero() {
                 </p>
               </div>
             </div>
-            <div className="reveal mt-7 max-w-md" style={{ transitionDelay: "0.4s" }}>
+            <div
+              className="reveal mt-7 max-w-md"
+              style={{ transitionDelay: "0.4s" }}
+            >
               <p className="text-slate-400 text-base leading-relaxed">
-                Passionate Software Engineer crafting pixel-perfect mobile experiences and robust full-stack systems. I transform complex ideas into elegant, scalable solutions—one commit at a time.
+                I am a Full-Stack & Mobile Developer with over 4 years of
+                experience building user-friendly websites and published iOS &
+                Android applications. Let's connect and create innovative
+                solutions together!.
               </p>
             </div>
-            <div className="reveal flex flex-wrap gap-4 mt-10" style={{ transitionDelay: "0.5s" }}>
-              <Link href="#projects" className="btn-primary relative z-10 inline-flex items-center gap-2 text-white font-semibold px-7 py-3.5 rounded-xl text-sm">
+            <div
+              className="reveal flex flex-wrap gap-4 mt-10"
+              style={{ transitionDelay: "0.5s" }}
+            >
+              <Link
+                href="#projects"
+                className="btn-primary relative z-10 inline-flex items-center gap-2 text-white font-semibold px-7 py-3.5 rounded-xl text-sm"
+              >
                 View Projects
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.5"
+                >
                   <path d="M5 12h14" />
                   <path d="m12 5 7 7-7 7" />
                 </svg>
               </Link>
-              <Link href="#contact" className="btn-secondary relative z-10 inline-flex items-center gap-2 font-semibold px-7 py-3.5 rounded-xl text-sm">
+              <Link
+                href="#contact"
+                className="btn-secondary relative z-10 inline-flex items-center gap-2 font-semibold px-7 py-3.5 rounded-xl text-sm"
+              >
                 Contact Me
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.5"
+                >
                   <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.15 3.4 2 2 0 0 1 3.12 1.23h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21 16z" />
                 </svg>
               </Link>
@@ -116,10 +151,35 @@ export default function Hero() {
 
           <div className="order-1 lg:order-2 flex justify-center">
             <div className="relative float-anim">
-              <div className="hex-ring absolute inset-0 scale-125 border-primary-500/10" style={{ animationDelay: "0s", borderRadius: "50%", width: "100%", height: "100%" }}></div>
-              <div className="hex-ring absolute inset-0 scale-150 border-emerald-500/8" style={{ animationDelay: "-3s", borderRadius: "50%", width: "100%", height: "100%" }}></div>
+              <div
+                className="hex-ring absolute inset-0 scale-125 border-primary-500/10"
+                style={{
+                  animationDelay: "0s",
+                  borderRadius: "50%",
+                  width: "100%",
+                  height: "100%",
+                }}
+              ></div>
+              <div
+                className="hex-ring absolute inset-0 scale-150 border-emerald-500/8"
+                style={{
+                  animationDelay: "-3s",
+                  borderRadius: "50%",
+                  width: "100%",
+                  height: "100%",
+                }}
+              ></div>
 
-              <div className="profile-glow" style={{ borderRadius: "50%", width: "340px", height: "340px", top: "-30px", left: "-30px" }}></div>
+              <div
+                className="profile-glow"
+                style={{
+                  borderRadius: "50%",
+                  width: "340px",
+                  height: "340px",
+                  top: "-30px",
+                  left: "-30px",
+                }}
+              ></div>
 
               <div className="absolute -top-6 -right-6 w-16 h-16 border-t-2 border-r-2 border-primary-500/40 rounded-tr-2xl"></div>
               <div className="absolute -bottom-6 -left-6 w-16 h-16 border-b-2 border-l-2 border-emerald-500/40 rounded-bl-2xl"></div>
@@ -127,18 +187,29 @@ export default function Hero() {
               <div className="absolute -right-10 top-10 glass rounded-xl px-4 py-3 z-10 hidden md:block">
                 <div className="flex items-center gap-2">
                   <div className="w-6 h-6 rounded-full bg-primary-500/20 flex items-center justify-center">
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#34d399" strokeWidth="2.5">
+                    <svg
+                      width="12"
+                      height="12"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="#34d399"
+                      strokeWidth="2.5"
+                    >
                       <polyline points="20 6 9 17 4 12" />
                     </svg>
                   </div>
-                  <span className="text-slate-300 text-xs font-mono">Available for hire</span>
+                  <span className="text-slate-300 text-xs font-mono">
+                    Available for hire
+                  </span>
                 </div>
               </div>
               <div className="absolute -left-12 bottom-14 glass rounded-xl px-4 py-3 z-10 hidden md:block">
                 <div className="flex items-center gap-2">
                   <span className="text-lg">⚡</span>
                   <div>
-                    <p className="text-slate-300 text-xs font-semibold">Flutter Dev</p>
+                    <p className="text-slate-300 text-xs font-semibold">
+                      Flutter Dev
+                    </p>
                     <p className="text-slate-500 text-[10px]">Mobile & Web</p>
                   </div>
                 </div>
@@ -150,12 +221,21 @@ export default function Hero() {
                     <div className="absolute inset-0 bg-gradient-to-br from-primary-600/20 via-transparent to-emerald-600/20"></div>
                     <div className="relative text-center">
                       <div className="w-28 h-28 rounded-full bg-gradient-to-br from-primary-500/30 to-emerald-500/30 border border-white/10 flex items-center justify-center mx-auto">
-                        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="rgba(148,163,184,0.6)" strokeWidth="1.5">
+                        <svg
+                          width="56"
+                          height="56"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="rgba(148,163,184,0.6)"
+                          strokeWidth="1.5"
+                        >
                           <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
                           <circle cx="12" cy="7" r="4" />
                         </svg>
                       </div>
-                      <p className="font-mono text-primary-400/50 text-xs mt-3">{"//"} profile.jpg</p>
+                      <p className="font-mono text-primary-400/50 text-xs mt-3">
+                        {"//"} profile.jpg
+                      </p>
                     </div>
                   </div>
                 </div>

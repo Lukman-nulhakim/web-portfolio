@@ -89,128 +89,271 @@ export const skills: Skill[] = [
 
 export const experiences: Experience[] = [
   {
-    title: "Fullstack Developer",
-    company: "PT. TechNova Indonesia",
-    date: "Jun 2024 – Present",
-    type: "Full-Time",
-    typeClass: "badge-green",
-    description:
-      "Led development of a multi-platform SaaS application serving 10,000+ users. Architected RESTful APIs with Laravel and built a cross-platform mobile app using Flutter. Reduced app load time by 40% through strategic caching and code optimization.",
-    achievements: [
-      "Built scalable REST API endpoints with Laravel 11",
-      "Developed Flutter app for iOS & Android (Play Store launch)",
-      "Implemented CI/CD pipeline reducing deployment time by 60%",
-      "Collaborated with cross-functional team of 8 engineers",
-    ],
-  },
-  {
-    title: "Mobile Developer",
-    company: "StartupKita",
-    date: "Jan 2023 – May 2024",
-    type: "Full-Time",
+    title: "Fullstack Web Developer",
+    company: "PT Teltics Media",
+    date: "Jun 2025 – Present",
+    type: "Full-time",
     typeClass: "badge-primary",
     description:
-      "Developed and maintained 3 production Flutter applications. Worked closely with UI/UX designers to deliver pixel-perfect interfaces and integrated payment gateways (Midtrans & Xendit).",
+      "Developed and optimized various web applications including ISP customer portals, agriculture drone platforms, sentiment analysis backends, and warehouse management systems.",
     achievements: [
-      "Shipped 3 Flutter apps to Google Play & App Store",
-      "Integrated Midtrans & Xendit payment gateways",
-      "Achieved 4.7★ average app rating across all products",
-      "Reduced crash rate to < 0.1% via Sentry monitoring",
+      "Implemented Singpass integration for Singapore ISP (Whizcomms) customer verification and onboarding",
+      "Optimized MongoDB database for Biota Spraying, reducing load time from >10 minutes to <10 seconds",
+      "Designed backend layer and APIs for Sosmed Sentimen Analytics to fetch and process raw scraping data",
+      "Built core business logic for Soka Accounting Inventory (WMS), covering dynamic unit conversion and stock movement",
     ],
   },
   {
-    title: "Backend Developer Intern",
-    company: "CV. Digital Nusantara",
-    date: "Jul 2022 – Dec 2022",
+    title: "AI Engineer",
+    company: "Badan Riset dan Inovasi Nasional RI (BRIN RI)",
+    date: "Sep 2024 – Jan 2025",
     type: "Internship",
-    typeClass: "badge-orange",
+    typeClass: "badge-accent",
     description:
-      "Contributed to backend development using PHP and Laravel. Built CRUD modules, designed database schemas in MySQL, and wrote unit tests using PHPUnit.",
+      "Developed a sentiment analysis system for the tourism sector to analyze reviews from destinations like Borobudur Temple and Komodo Island.",
     achievements: [
-      "Built 15+ CRUD API endpoints in Laravel",
-      "Designed normalized MySQL schemas for 3 modules",
-      "Wrote PHPUnit tests achieving 80% code coverage",
+      "Collected review datasets via Python web scraping",
+      "Analyzed data using the IndoBERT model, achieving 99.76% accuracy",
+      "Integrated the analysis results into the Explorenesia website development",
     ],
   },
   {
-    title: "Freelance Developer",
-    company: "Self-Employed",
-    date: "2021 – 2022",
+    title: "Mobile Developer (Flutter)",
+    company: "Rumah Sakit Graha Sehat",
+    date: "Jun 2024 – Sep 2024",
     type: "Freelance",
-    typeClass: "badge-purple",
+    typeClass: "badge-secondary",
     description:
-      "Delivered custom web and mobile solutions for local businesses. Projects included company profiles, e-commerce sites, and internal management tools.",
+      "Developed a mobile attendance application for hospital staff, focusing on location-based tracking and automated request submissions.",
     achievements: [
-      "Delivered 8+ client projects on time and budget",
-      "Built e-commerce platform with React + Node.js",
-      "Maintained 100% client satisfaction rate",
+      "Implemented geofencing-based attendance integrated with staff schedules",
+      "Built features for leave/sick permit submissions and shift swapping",
+      "Developed an anti-fraud system to detect anomalies in permit submissions (e.g., fake sick notes)",
+    ],
+  },
+  {
+    title: "Mobile Developer (Flutter)",
+    company: "JTI Innovation Center",
+    date: "Feb 2024 – Jun 2024",
+    type: "Internship",
+    typeClass: "badge-accent",
+    description:
+      "Transformed the CDC-Online alumni application from a static platform into a fully dynamic, API-driven mobile app for Jember State Polytechnic.",
+    achievements: [
+      "Developed an alumni networking and tracer study tool",
+      "Enabled graduates to connect and update their post-graduation employment or study status",
+      "Successfully published the application to the Google Play Store",
+    ],
+  },
+  {
+    title: "Mobile (Flutter) & Fullstack Web Developer",
+    company: "PT Barouk Raya Technology",
+    date: "Jun 2023 – May 2024",
+    type: "Contract",
+    typeClass: "badge-secondary",
+    description:
+      "Developed end-to-end Web and Mobile platforms for Loan Origination Systems (LOS) and Human Capital Management Systems (HCMS).",
+    achievements: [
+      "Developed Web LOS to process, manage, and automate end-to-end credit workflows",
+      "Built Web HCMS for centralized human resource management, payroll, and attendance",
+      "Created Mobile LOS for field agents to facilitate real-time data entry and document collection",
+      "Developed Mobile HCMS (ESS) enabling employees to submit permits, view payslips, and perform mobile attendance",
+    ],
+  },
+  {
+    title: "Web Developer",
+    company: "CV Anugerah Alam Abadi",
+    date: "Sep 2019 – Feb 2020",
+    type: "Internship",
+    typeClass: "badge-accent",
+    description:
+      "Developed a web-based production tracking application to monitor work output and efficiency in real-time.",
+    achievements: [
+      "Built a system covering the entire production line (wood intake, rotary, press, repair, plywood, packing)",
+      "Designed the system to reliably support 24-hour operations for both day and night shifts",
     ],
   },
 ];
 
 export const projects: Project[] = [
   {
-    title: "GroceryGo — Smart Shopping",
-    desc: "Cross-platform grocery delivery app with real-time tracking, AI-based recommendations, and seamless payment integration.",
-    image:
-      "https://images.unsplash.com/photo-1542838132-92c53300491e?w=600&q=80",
+    title: "Attendance App — Face Recognition (2D-LDA & KNN)",
+    desc: "Aplikasi absensi cerdas berbasis mobile yang dilengkapi dengan teknologi Machine Learning untuk sistem pengenalan wajah (Face Recognition). Menggunakan kombinasi algoritma Two-Dimensional Linear Discriminant Analysis (2D-LDA) untuk ekstraksi fitur dan K-Nearest Neighbor (KNN) untuk klasifikasi wajah dengan tingkat akurasi yang tinggi.",
+    image: "/projects/attendance_apps.png",
+    tech: ["Flutter", "Flutter Bloc", "MySQL", "Rest API", "Laravel"],
+    live: "#",
+    github: "https://github.com/Rhomaedy1201/Attendace-Online-Polije.git",
+    category: "Mobile",
+  },
+  {
+    title: "Web Go-Thrift - Secondhand Marketplace",
+    desc: "Platform marketplace pakaian bekas (thrift) terintegrasi. Menyediakan antarmuka website untuk landing page dan dashboard penjual, serta aplikasi mobile bagi pembeli untuk mencari produk, melakukan transaksi pembayaran, hingga melacak pengiriman barang (J&T, JNE, dll).",
+    image: "/projects/web_thrift.jpeg",
     images: [
       {
-        url: "https://images.unsplash.com/photo-1542838132-92c53300491e?w=1200&q=80",
-        caption: "Home Screen: Browse fresh products and categories.",
+        url: "/projects/web_thrift.jpeg",
+        caption: "Web Interface: User-friendly design for easy navigation.",
       },
       {
-        url: "https://images.unsplash.com/photo-1534452203293-494d7ddbf7e0?w=1200&q=80",
-        caption: "Cart Checkout: Seamless payment flow.",
+        url: "/projects/mobile_thrif.jpeg",
+        caption:
+          "Mobile Phone Interface: User-friendly design for easy navigation.",
       },
     ],
-    tech: ["Flutter", "Dart", "Firebase", "Node.js"],
+    tech: ["Laravel", "Rest API", "MySQL", "Firebase"],
     live: "#",
     github: "#",
+    category: "Website",
   },
   {
-    title: "EduKita — LMS Platform",
-    desc: "Full-featured Learning Management System for Indonesian schools, supporting video lectures, quizzes, and progress tracking.",
-    image:
-      "https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=600&q=80",
-    tech: ["React", "Laravel", "MySQL", "AWS"],
+    title: "Go-Thrift - Secondhand Marketplace",
+    desc: "Platform marketplace pakaian bekas (thrift) terintegrasi. Menyediakan antarmuka website untuk landing page dan dashboard penjual, serta aplikasi mobile bagi pembeli untuk mencari produk, melakukan transaksi pembayaran, hingga melacak pengiriman barang (J&T, JNE, dll).",
+    image: "/projects/mobile_thrif.jpeg",
+    images: [
+      {
+        url: "/projects/mobile_thrif.jpeg",
+        caption:
+          "Mobile Phone Interface: User-friendly design for easy navigation.",
+      },
+      {
+        url: "/projects/web_thrift.jpeg",
+        caption: "Web Interface: User-friendly design for easy navigation.",
+      },
+    ],
+    tech: ["Flutter", "Rest API", "MySQL", "Getx", "Firebase"],
     live: "#",
-    github: "#",
+    github: "https://github.com/Rhomaedy1201/thrifthingApp.git",
+    category: "Mobile",
   },
   {
-    title: "FinTrack — Budget Manager",
-    desc: "Personal finance tracker with beautiful charts, smart categorization, and multi-currency support built with Flutter.",
-    image:
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
-    tech: ["Flutter", "MongoDB", "Node.js", "Chart.js"],
+    title: "E-Learning Quiz Adaptif - Mobile",
+    desc: "Platform E-Learning terpadu untuk sekolah tingkat SD, SMP, dan SMK. Dilengkapi fitur pengumpulan tugas dan kuis adaptif, di mana tingkat kesulitan soal akan meningkat secara otomatis jika siswa berhasil menjawab lebih dari 4 dari 7 pertanyaan dengan benar.",
+    image: "/projects/e-learning-quiz.png",
+    images: [
+      {
+        url: "/projects/e-learning-quiz.png",
+        caption:
+          "Mobile Interface: User-friendly design for easy navigation and interactive learning experience.",
+      },
+      {
+        url: "/projects/elearning_adptif/admin_role/dashboard.png",
+        caption:
+          "role admin dashboard: manage users, view analytics, and oversee the platform.",
+      },
+      {
+        url: "/projects/elearning_adptif/admin_role/master_data.png",
+        caption:
+          "role admin master data management: manage subjects, classes, and question banks.",
+      },
+      {
+        url: "/projects/elearning_adptif/guru_role/materi.png",
+        caption: "role guru materi: create and manage learning materials.",
+      },
+      {
+        url: "/projects/elearning_adptif/guru_role/materi_detail.png",
+        caption:
+          "role guru materi detail: view and edit individual learning materials.",
+      },
+      {
+        url: "/projects/elearning_adptif/guru_role/tugas.png",
+        caption: "role guru tugas: create and manage learning tasks.",
+      },
+      {
+        url: "/projects/elearning_adptif/guru_role/quiz.png",
+        caption: "role guru quiz: create and manage interactive quizzes.",
+      },
+    ],
+    tech: ["Flutter", "Laravel", "Rest API", "MySQL", "Flutter Bloc"],
     live: "#",
-    github: "#",
+    github: "https://github.com/Itzfebry/elearning-ui.git",
+    category: "Mobile",
   },
   {
-    title: "NexStore — E-Commerce API",
-    desc: "Headless e-commerce REST API with inventory management, order processing, and Midtrans payment gateway.",
-    image:
-      "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80",
-    tech: ["Laravel", "MySQL", "Redis", "Docker"],
+    title: "E-Learning Quiz Adaptif - Website",
+    desc: "Platform E-Learning terpadu untuk sekolah tingkat SD, SMP, dan SMK. Dilengkapi fitur pengumpulan tugas dan kuis adaptif, di mana tingkat kesulitan soal akan meningkat secara otomatis jika siswa berhasil menjawab lebih dari 4 dari 7 pertanyaan dengan benar.",
+    image: "/projects/elearning_adptif/admin_role/dashboard.png",
+    images: [
+      {
+        url: "/projects/elearning_adptif/admin_role/dashboard.png",
+        caption:
+          "role admin dashboard: manage users, view analytics, and oversee the platform.",
+      },
+      {
+        url: "/projects/elearning_adptif/admin_role/master_data.png",
+        caption:
+          "role admin master data management: manage subjects, classes, and question banks.",
+      },
+      {
+        url: "/projects/elearning_adptif/guru_role/materi.png",
+        caption: "role guru materi: create and manage learning materials.",
+      },
+      {
+        url: "/projects/elearning_adptif/guru_role/materi_detail.png",
+        caption:
+          "role guru materi detail: view and edit individual learning materials.",
+      },
+      {
+        url: "/projects/elearning_adptif/guru_role/tugas.png",
+        caption: "role guru tugas: create and manage learning tasks.",
+      },
+      {
+        url: "/projects/elearning_adptif/guru_role/quiz.png",
+        caption: "role guru quiz: create and manage interactive quizzes.",
+      },
+      {
+        url: "/projects/e-learning-quiz.png",
+        caption:
+          "Mobile Interface: User-friendly design for easy navigation and interactive learning experience.",
+      },
+    ],
+    tech: ["Laravel", "Rest API", "MySQL"],
     live: "#",
     github: "#",
+    category: "Website",
   },
   {
-    title: "ChatWave — Real-Time Chat",
-    desc: "End-to-end encrypted messaging app with group chats, file sharing, and voice message support.",
-    image:
-      "https://images.unsplash.com/photo-1611746872915-64382b5c76da?w=600&q=80",
-    tech: ["React", "Socket.io", "Node.js", "MongoDB"],
+    title: "Go Rent — Rental Mobil dan Motor",
+    desc: "Aplikasi penyewaan mobil dan motor berbasis mobile yang memudahkan pengguna untuk mencari, memesan, dan mengelola jadwal sewa kendaraan dengan antarmuka yang ramah pengguna.",
+    image: "/projects/go-rent.jpeg",
+    tech: ["Flutter", "MySQL", "Rest API", "Getx"],
     live: "#",
-    github: "#",
+    github: "https://github.com/Rhomaedy1201/Go-Rent.git",
+    category: "Mobile",
   },
   {
-    title: "AgriSmart — Farm Monitor",
-    desc: "IoT-powered agriculture monitoring dashboard with real-time sensor data, alerts, and predictive analytics.",
-    image:
-      "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=600&q=80",
-    tech: ["React", "Node.js", "MQTT", "MongoDB"],
+    title: "SI DEMUNG — Pengaduan Desa DEMUNG",
+    desc: "Aplikasi mobile berbasis Android yang memfasilitasi masyarakat Desa Demung untuk melakukan pelaporan dan pengaduan layanan masyarakat secara online dengan mudah, cepat, dan transparan.",
+    image: "/projects/si_demung.jpeg",
+    tech: ["Java", "Android Studio", "Fetch API", "MySQL"],
+    live: "#",
+    github: "https://github.com/Rhomaedy1201/Mobile-Sidemung.git",
+    category: "Mobile",
+  },
+  {
+    title: "Personality Test — Psychological Assessment",
+    desc: "Aplikasi berbasis Android yang dirancang untuk penilaian psikologis, menampilkan kuesioner interaktif dan analisis sifat kepribadian secara mendetail seperti Introvert, Extrovert, dan Ambivert.",
+    image: "/projects/personality_test.png",
+    tech: ["Java", "Android Studio", "Fetch API", "MySQL"],
+    live: "#",
+    github: "https://github.com/Rhomaedy1201/Personality-Test-App.git",
+    category: "Mobile",
+  },
+  {
+    title: "ARRAHMAH RENT — Solution for Your Transportation Needs",
+    desc: "platform jasa rental mobil yang beroperasi di wilayah Surabaya dan sekitarnya. Dalam proyek ini, saya membangun beberapa fitur utama yang berkaitan dengan sistem invoice dan billing.",
+    image: "/projects/arrahman_rent.png",
+    tech: ["Flutter", "MySQL", "Laravel", "Rest API", "Getx"],
+    live: "#",
+    github: "https://github.com/Rhomaedy1201/Arrahman-Rent-Mobile.git",
+    category: "Mobile",
+  },
+  {
+    title: "TOKO ATK — Inventory Management System",
+    desc: "Sistem manajemen inventaris untuk toko alat tulis, dengan fitur pencatatan stok, laporan penjualan, dan integrasi dengan sistem pembayaran.",
+    image: "/projects/toko_atk.png",
+    tech: ["Java", "MySQL", "Netbeans", "Desktop App"],
     live: "#",
     github: "#",
+    category: "Desktop",
   },
 ];

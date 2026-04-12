@@ -29,4 +29,5 @@ export interface Project {
   tech: string[];
   live: string;
   github: string;
+  category: "Mobile" | "Website" | "Desktop";
 }
