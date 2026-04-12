@@ -1,6 +1,8 @@
+import { ReactNode } from "react";
+
 export interface Skill {
   name: string;
-  icon: string;
+  icon: ReactNode | string;
   color: string;
   border: string;
   text: string;

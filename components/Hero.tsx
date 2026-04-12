@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 
 const roles = [
   "Software Engineer",
@@ -74,17 +75,17 @@ export default function Hero() {
         }}
       ></div>
 
-      <div className="max-w-7xl mx-auto px-6 py-24 w-full">
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12 lg:py-24 w-full">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
           <div className="order-2 lg:order-1" id="about">
             <div className="reveal" style={{ transitionDelay: "0.1s" }}>
               <span className="section-tag">{"//"} Hello, World</span>
             </div>
             <div className="reveal mt-5" style={{ transitionDelay: "0.2s" }}>
-              <p className="font-mono text-slate-400 text-base mb-2">
+              <p className="font-mono text-slate-400 text-sm md:text-base mb-2">
                 Hi there! I&apos;m
               </p>
-              <h1 className="font-syne font-extrabold text-5xl md:text-6xl xl:text-7xl text-white leading-[1.05] tracking-tight">
+              <h1 className="font-syne font-extrabold text-4xl sm:text-5xl md:text-6xl xl:text-7xl text-white leading-[1.05] tracking-tight">
                 Muhammad
                 <br />
                 <span className="grad-text">Rhomaedi</span>
@@ -171,7 +172,7 @@ export default function Hero() {
               ></div>
 
               <div
-                className="profile-glow"
+                className="profile-glow hidden md:block"
                 style={{
                   borderRadius: "50%",
                   width: "340px",
@@ -181,8 +182,8 @@ export default function Hero() {
                 }}
               ></div>
 
-              <div className="absolute -top-6 -right-6 w-16 h-16 border-t-2 border-r-2 border-primary-500/40 rounded-tr-2xl"></div>
-              <div className="absolute -bottom-6 -left-6 w-16 h-16 border-b-2 border-l-2 border-emerald-500/40 rounded-bl-2xl"></div>
+              <div className="absolute -top-4 -right-4 md:-top-6 md:-right-6 w-12 h-12 md:w-16 md:h-16 border-t-2 border-r-2 border-primary-500/40 rounded-tr-2xl"></div>
+              <div className="absolute -bottom-4 -left-4 md:-bottom-6 md:-left-6 w-12 h-12 md:w-16 md:h-16 border-b-2 border-l-2 border-emerald-500/40 rounded-bl-2xl"></div>
 
               <div className="absolute -right-10 top-10 glass rounded-xl px-4 py-3 z-10 hidden md:block">
                 <div className="flex items-center gap-2">
@@ -215,28 +216,17 @@ export default function Hero() {
                 </div>
               </div>
 
-              <div className="profile-ring w-72 h-72 md:w-80 md:h-80 relative">
+              <div className="profile-ring w-64 h-64 sm:w-72 sm:h-72 md:w-80 md:h-80 relative mx-auto my-6 md:my-0">
                 <div className="profile-img-inner w-full h-full relative z-[2]">
-                  <div className="w-full h-full rounded-full bg-gradient-to-br from-slate-800 via-slate-900 to-slate-950 flex items-center justify-center relative overflow-hidden">
-                    <div className="absolute inset-0 bg-gradient-to-br from-primary-600/20 via-transparent to-emerald-600/20"></div>
-                    <div className="relative text-center">
-                      <div className="w-28 h-28 rounded-full bg-gradient-to-br from-primary-500/30 to-emerald-500/30 border border-white/10 flex items-center justify-center mx-auto">
-                        <svg
-                          width="56"
-                          height="56"
-                          viewBox="0 0 24 24"
-                          fill="none"
-                          stroke="rgba(148,163,184,0.6)"
-                          strokeWidth="1.5"
-                        >
-                          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
-                          <circle cx="12" cy="7" r="4" />
-                        </svg>
-                      </div>
-                      <p className="font-mono text-primary-400/50 text-xs mt-3">
-                        {"//"} profile.jpg
-                      </p>
-                    </div>
+                  <div className="w-full h-full rounded-full bg-gradient-to-br from-slate-800 via-slate-900 to-slate-950 flex items-center justify-center relative overflow-hidden group">
+                    <div className="absolute inset-0 bg-gradient-to-br from-primary-600/20 via-transparent to-emerald-600/20 z-10 pointer-events-none"></div>
+                    <Image
+                      src="/profile/profile.png"
+                      alt="Muhammad Rhomaedi"
+                      fill
+                      className="object-cover transition-transform duration-700 group-hover:scale-105 z-0"
+                      priority
+                    />
                   </div>
                 </div>
               </div>
