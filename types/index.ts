@@ -16,10 +16,16 @@ export interface Experience {
   achievements: string[];
 }
 
+export interface ProjectImage {
+  url: string;
+  caption?: string;
+}
+
 export interface Project {
   title: string;
   desc: string;
   image: string;
+  images?: ProjectImage[];
   tech: string[];
   live: string;
   github: string;
