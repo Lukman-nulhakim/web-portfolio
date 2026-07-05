@@ -29,8 +29,8 @@ export default function Skills() {
           Skills & <span className="grad-text">Technologies</span>
         </h2>
         <p className="text-slate-400 mt-4 max-w-xl mx-auto">
-          The tools and languages I wield to bring ideas to life across web
-          and backend development.
+          The tools and languages I wield to bring ideas to life across mobile,
+          web, and backend.
         </p>
       </div>
 

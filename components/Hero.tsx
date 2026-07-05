@@ -5,10 +5,10 @@ import Link from "next/link";
 import Image from "next/image";
 
 const roles = [
-  "Full Stack Developer",
-  "Laravel Developer",
-  "Backend Engineer",
-  "JavaScript Developer",
+  "Software Engineer",
+  "Mobile Developer",
+  "Fullstack Developer",
+  "Flutter Specialist",
 ];
 
 export default function Hero() {
@@ -86,9 +86,9 @@ export default function Hero() {
                 Hi there! I&apos;m
               </p>
               <h1 className="font-syne font-extrabold text-4xl sm:text-5xl md:text-6xl xl:text-7xl text-white leading-[1.05] tracking-tight">
-                Lukman
+                Muhammad
                 <br />
-                <span className="grad-text">Nulhakim</span>
+                <span className="grad-text">Rhomaedi</span>
               </h1>
             </div>
             <div className="reveal mt-6" style={{ transitionDelay: "0.3s" }}>
@@ -104,11 +104,10 @@ export default function Hero() {
               style={{ transitionDelay: "0.4s" }}
             >
               <p className="text-slate-400 text-base leading-relaxed">
-                I am a Full Stack Developer with 5+ years of experience
-                building enterprise-scale web applications using PHP,
-                Laravel, and JavaScript across B2B e-commerce, insurance, and
-                healthcare industries. Let&apos;s connect and create
-                innovative solutions together!
+                I am a Full-Stack & Mobile Developer with over 4 years of
+                experience building user-friendly websites and published iOS &
+                Android applications. Let's connect and create innovative
+                solutions together!.
               </p>
             </div>
             <div
@@ -210,9 +209,9 @@ export default function Hero() {
                   <span className="text-lg">⚡</span>
                   <div>
                     <p className="text-slate-300 text-xs font-semibold">
-                      Laravel Dev
+                      Flutter Dev
                     </p>
-                    <p className="text-slate-500 text-[10px]">Backend & Web</p>
+                    <p className="text-slate-500 text-[10px]">Mobile & Web</p>
                   </div>
                 </div>
               </div>
@@ -222,8 +221,8 @@ export default function Hero() {
                   <div className="w-full h-full rounded-full bg-gradient-to-br from-slate-800 via-slate-900 to-slate-950 flex items-center justify-center relative overflow-hidden group">
                     <div className="absolute inset-0 bg-gradient-to-br from-primary-600/20 via-transparent to-emerald-600/20 z-10 pointer-events-none"></div>
                     <Image
-                      src="/profile/profile.jpg"
-                      alt="Lukman Nulhakim"
+                      src="/profile/profile.png"
+                      alt="Muhammad Rhomaedi"
                       fill
                       className="object-cover transition-transform duration-700 group-hover:scale-105 z-0"
                       priority
