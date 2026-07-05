@@ -43,7 +43,7 @@ export default function Contact() {
     setSubmitting(true);
     try {
       const res = await fetch(
-        "https://formsubmit.co/ajax/ce446bfff669c67f1b13b0c18d80b28e",
+        "https://formsubmit.co/ajax/lukmannulhakim1402@gmail.com",
         {
           method: "POST",
           headers: {
@@ -108,7 +108,7 @@ export default function Contact() {
                     height="20"
                     viewBox="0 0 24 24"
                     fill="none"
-                    stroke="#34d399"
+                    stroke="#38bdf8"
                     strokeWidth="1.8"
                   >
                     <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
@@ -120,21 +120,48 @@ export default function Contact() {
                     Email
                   </p>
                   <a
-                    href="mailto:rhomaedi@email.com"
+                    href="mailto:lukmannulhakim1402@gmail.com"
                     className="text-slate-200 text-sm hover:text-primary-400 transition-colors"
                   >
-                    muhammadrhomaedi@gmail.com
+                    lukmannulhakim1402@gmail.com
                   </a>
                 </div>
               </div>
               <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-xl bg-emerald-600/15 border border-emerald-500/20 flex items-center justify-center flex-shrink-0">
+                <div className="w-12 h-12 rounded-xl bg-sky-600/15 border border-sky-500/20 flex items-center justify-center flex-shrink-0">
                   <svg
                     width="20"
                     height="20"
                     viewBox="0 0 24 24"
                     fill="none"
-                    stroke="#34d399"
+                    stroke="#38bdf8"
+                    strokeWidth="1.8"
+                  >
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.15 3.4 2 2 0 0 1 3.12 1.23h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21 16z" />
+                  </svg>
+                </div>
+                <div>
+                  <p className="text-slate-500 text-xs font-mono uppercase tracking-wide">
+                    Phone / WhatsApp
+                  </p>
+                  <a
+                    href="https://wa.me/6288212472190"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-slate-200 text-sm hover:text-primary-400 transition-colors"
+                  >
+                    +62 882-1247-2190
+                  </a>
+                </div>
+              </div>
+              <div className="flex items-center gap-4">
+                <div className="w-12 h-12 rounded-xl bg-blue-600/15 border border-blue-500/20 flex items-center justify-center flex-shrink-0">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#38bdf8"
                     strokeWidth="1.8"
                   >
                     <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
@@ -145,7 +172,7 @@ export default function Contact() {
                   <p className="text-slate-500 text-xs font-mono uppercase tracking-wide">
                     Location
                   </p>
-                  <p className="text-slate-200 text-sm">Indonesia 🇮🇩</p>
+                  <p className="text-slate-200 text-sm">Tangerang, Indonesia 🇮🇩</p>
                 </div>
               </div>
             </div>
@@ -157,7 +184,7 @@ export default function Contact() {
               <div className="flex gap-3">
                 {/* GitHub */}
                 <a
-                  href="https://github.com/Rhomaedy1201"
+                  href="https://github.com/Lukman-nulhakim"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group w-11 h-11 rounded-xl bg-slate-800/60 border border-white/8 flex items-center justify-center hover:border-primary-500/40 hover:bg-primary-600/10 transition-all"
@@ -178,7 +205,7 @@ export default function Contact() {
                 </a>
                 {/* LinkedIn */}
                 <a
-                  href="https://www.linkedin.com/in/muhammad-rhomaedi-085713238/"
+                  href="https://www.linkedin.com/in/lukman-nulhakim-89740a1b5/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group w-11 h-11 rounded-xl bg-slate-800/60 border border-white/8 flex items-center justify-center hover:border-primary-500/40 hover:bg-primary-600/10 transition-all"
