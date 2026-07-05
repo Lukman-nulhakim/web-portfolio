@@ -30,7 +30,7 @@ export default function Navbar() {
             <span className="font-mono text-primary-400 text-sm font-bold">R</span>
           </div> */}
           <span className="font-syne font-bold text-white text-lg tracking-tight">
-            <span className="text-primary-400">Lukman</span>Nulhakim
+            <span className="text-primary-400">M.</span>Rhomaedi
           </span>
         </Link>
 
@@ -54,8 +54,7 @@ export default function Navbar() {
 
         <div className="flex items-center gap-4">
           <a
-            href="/CV_LUKMAN_NULHAKIM.pdf"
-            download
+            href="#"
             className="hidden md:inline-flex items-center gap-2 btn-primary text-white text-sm font-semibold px-5 py-2.5 rounded-lg relative z-10"
           >
             <svg
@@ -146,8 +145,7 @@ export default function Navbar() {
             Contact
           </Link>
           <a
-            href="/CV_LUKMAN_NULHAKIM.pdf"
-            download
+            href="#"
             className="btn-primary text-white text-sm font-semibold px-5 py-3 rounded-lg text-center relative z-10"
             onClick={() => setMenuOpen(false)}
           >

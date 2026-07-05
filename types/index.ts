@@ -26,11 +26,10 @@ export interface ProjectImage {
 export interface Project {
   title: string;
   desc: string;
-  image?: string;
+  image: string;
   images?: ProjectImage[];
-  icon?: ReactNode;
   tech: string[];
-  live?: string;
-  github?: string;
-  category: "Enterprise" | "Freelance";
+  live: string;
+  github: string;
+  category: "Mobile" | "Website" | "Desktop";
 }
