@@ -7,30 +7,30 @@ import Link from "next/link";
 import Image from "next/image";
 
 const techColors: Record<string, string> = {
-  Flutter: "badge-primary",
-  Dart: "badge-primary",
-  React: "badge-primary",
-  "Node.js": "badge-green",
   PHP: "badge-purple",
   Laravel: "badge-orange",
+  JavaScript: "badge-primary",
+  "React JS": "badge-primary",
+  "Vue JS": "badge-green",
+  "Node.js": "badge-green",
   MongoDB: "badge-green",
   Git: "badge-orange",
   Firebase: "badge-orange",
   MySQL: "badge-primary",
-  Redis: "badge-orange",
-  Docker: "badge-primary",
+  "SQL Server": "badge-primary",
   AWS: "badge-orange",
-  "Chart.js": "badge-purple",
-  "Socket.io": "badge-green",
-  MQTT: "badge-green",
+  Podman: "badge-purple",
+  WordPress: "badge-purple",
+  "Rank Math": "badge-green",
+  Polylang: "badge-green",
 };
 
 export default function Projects() {
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
-  const [filter, setFilter] = useState<
-    "All" | "Mobile" | "Website" | "Desktop"
-  >("All");
+  const [filter, setFilter] = useState<"All" | "Enterprise" | "Freelance">(
+    "All",
+  );
 
   const filteredProjects = projects.filter(
     (p) => filter === "All" || p.category === filter,
@@ -62,17 +62,19 @@ export default function Projects() {
             Recent <span className="grad-text">Projects</span>
           </h2>
           <p className="text-slate-400 mt-4 max-w-xl mx-auto">
-            A curated selection of projects that showcase my range from mobile
-            apps to full-stack platforms.
+            A curated selection of enterprise and freelance projects that
+            showcase my range across full-stack web platforms.
           </p>
         </div>
 
         {/* Filters */}
         <div className="flex flex-wrap justify-center gap-3 mb-12 reveal">
-          {["All", "Mobile", "Website", "Desktop"].map((f) => (
+          {["All", "Enterprise", "Freelance"].map((f) => (
             <button
               key={f}
-              onClick={() => setFilter(f as any)}
+              onClick={() =>
+                setFilter(f as "All" | "Enterprise" | "Freelance")
+              }
               className={`px-6 py-2 rounded-full font-syne text-sm font-semibold transition-all ${
                 filter === f
                   ? "bg-primary-500 text-white shadow-lg shadow-primary-500/25"
@@ -94,43 +96,55 @@ export default function Projects() {
               className="project-card reveal"
               style={{ transitionDelay: `${i * 0.1}s` }}
             >
-              <div
-                className="card-img h-48 relative overflow-hidden cursor-pointer group"
-                onClick={() => {
-                  setSelectedProject(p);
-                  setCurrentImageIndex(0);
-                }}
-              >
-                <Image
-                  src={p.image}
-                  alt={p.title}
-                  width={600}
-                  height={400}
-                  priority={i < 3}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent"></div>
-                <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/40 backdrop-blur-sm z-10">
-                  <span className="text-white font-semibold flex flex-col items-center gap-2">
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    >
-                      <circle cx="11" cy="11" r="8"></circle>
-                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                      <line x1="11" y1="8" x2="11" y2="14"></line>
-                      <line x1="8" y1="11" x2="14" y2="11"></line>
-                    </svg>
-                    View Preview
+              {p.image ? (
+                <div
+                  className="card-img h-48 relative overflow-hidden cursor-pointer group"
+                  onClick={() => {
+                    setSelectedProject(p);
+                    setCurrentImageIndex(0);
+                  }}
+                >
+                  <Image
+                    src={p.image}
+                    alt={p.title}
+                    width={600}
+                    height={400}
+                    priority={i < 3}
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent"></div>
+                  <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/40 backdrop-blur-sm z-10">
+                    <span className="text-white font-semibold flex flex-col items-center gap-2">
+                      <svg
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      >
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        <line x1="11" y1="8" x2="11" y2="14"></line>
+                        <line x1="8" y1="11" x2="14" y2="11"></line>
+                      </svg>
+                      View Preview
+                    </span>
+                  </div>
+                </div>
+              ) : (
+                <div className="card-img h-48 relative overflow-hidden flex items-center justify-center bg-gradient-to-br from-primary-600/15 via-slate-900 to-slate-950">
+                  <div className="absolute inset-0 opacity-[0.06]" style={{
+                    backgroundImage: "linear-gradient(rgba(148,163,184,1) 1px, transparent 1px), linear-gradient(90deg, rgba(148,163,184,1) 1px, transparent 1px)",
+                    backgroundSize: "24px 24px",
+                  }}></div>
+                  <span className="text-primary-400 text-5xl relative z-10 drop-shadow-lg">
+                    {p.icon ?? "💼"}
                   </span>
                 </div>
-              </div>
+              )}
               <div className="p-6">
                 <h3 className="font-syne font-bold text-white text-lg mb-2">
                   {p.title}
@@ -148,42 +162,56 @@ export default function Projects() {
                     </span>
                   ))}
                 </div>
-                <div className="flex gap-3">
-                  <Link
-                    href={p.live}
-                    className="btn-primary relative z-10 flex-1 flex items-center justify-center gap-1.5 text-white text-xs font-semibold py-2.5 rounded-lg"
-                  >
-                    <svg
-                      width="13"
-                      height="13"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2.5"
-                    >
-                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-                      <polyline points="15 3 21 3 21 9" />
-                      <line x1="10" y1="14" x2="21" y2="3" />
-                    </svg>
-                    Live Preview
-                  </Link>
-                  <Link
-                    href={p.github}
-                    className="btn-secondary relative z-10 flex-1 flex items-center justify-center gap-1.5 text-xs font-semibold py-2.5 rounded-lg"
-                  >
-                    <svg
-                      width="13"
-                      height="13"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                    >
-                      <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-                    </svg>
-                    Source
-                  </Link>
-                </div>
+                {(p.live && p.live !== "#") || (p.github && p.github !== "#") ? (
+                  <div className="flex gap-3">
+                    {p.live && p.live !== "#" && (
+                      <Link
+                        href={p.live}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn-primary relative z-10 flex-1 flex items-center justify-center gap-1.5 text-white text-xs font-semibold py-2.5 rounded-lg"
+                      >
+                        <svg
+                          width="13"
+                          height="13"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="2.5"
+                        >
+                          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                          <polyline points="15 3 21 3 21 9" />
+                          <line x1="10" y1="14" x2="21" y2="3" />
+                        </svg>
+                        Live Site
+                      </Link>
+                    )}
+                    {p.github && p.github !== "#" && (
+                      <Link
+                        href={p.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn-secondary relative z-10 flex-1 flex items-center justify-center gap-1.5 text-xs font-semibold py-2.5 rounded-lg"
+                      >
+                        <svg
+                          width="13"
+                          height="13"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="2"
+                        >
+                          <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                        </svg>
+                        Source
+                      </Link>
+                    )}
+                  </div>
+                ) : (
+                  <p className="font-mono text-xs text-slate-500">
+                    {"//"} Internal / proprietary project
+                  </p>
+                )}
               </div>
             </div>
           ))}
@@ -317,7 +345,7 @@ export default function Projects() {
                     )}
                   </div>
                 </>
-              ) : (
+              ) : selectedProject.image ? (
                 <div className="w-full max-w-4xl relative aspect-video rounded-xl overflow-hidden shadow-2xl">
                   <Image
                     src={selectedProject.image}
@@ -334,7 +362,7 @@ export default function Projects() {
                     </div>
                   </div>
                 </div>
-              )}
+              ) : null}
             </div>
           </div>
         </div>

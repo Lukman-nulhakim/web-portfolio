@@ -23,8 +23,8 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Muhammad Rhomaedi — Software Engineer",
-  description: "Portfolio of Muhammad Rhomaedi",
+  title: "Lukman Nulhakim — Full Stack Developer",
+  description: "Portfolio of Lukman Nulhakim, Full Stack Developer",
 };
 
 export default function RootLayout({
