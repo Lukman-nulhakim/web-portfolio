@@ -2,8 +2,19 @@
 
 import { useEffect } from "react";
 import Link from "next/link";
+import React from 'react';
+import {
+  SiPhp, SiNeo4J, SiMysql, SiJavascript
+} from 'react-icons/si';
 
 const certifications = [
+  {
+    icon: React.createElement(SiNeo4J),
+    title: "Neo4j Fundamentals",
+    issuer: "Neo4j",
+    issued: "Jul 2026",
+    href: "https://graphacademy.neo4j.com/c/243e0734-f513-4b22-a864-e0b13dceff9c",
+  },
   {
     icon: "🤖",
     title: "Code Generation and Optimization Using IBM Granite",
@@ -12,14 +23,14 @@ const certifications = [
     href: "https://www.credly.com/badges/cb327d99-826f-4cd1-9449-2d6ed7d12288",
   },
   {
-    icon: "🗄️",
+    icon: React.createElement(SiMysql),
     title: "MySQL from Beginner to Advanced",
     issuer: "Online Course",
     issued: "Jan 2023",
     href: "/certificates/mysql.jpg",
   },
   {
-    icon: "📜",
+    icon: React.createElement(SiJavascript),
     title: "JavaScript Programming from Beginner to Advanced",
     issuer: "Online Course",
     issued: "Jul 2022",

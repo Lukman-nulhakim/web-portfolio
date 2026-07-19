@@ -239,6 +239,7 @@
     content: "";
     position: absolute;
     inset: 0;
+    z-index: -1;
     background: linear-gradient(135deg, #3b82f6, #0284c7);
     opacity: 0;
     transition: opacity 0.3s;
